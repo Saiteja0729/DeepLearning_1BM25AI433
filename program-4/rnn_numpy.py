@@ -1,11 +1,11 @@
 # CE3 Part B - Basic RNN + backpropagation through time in NumPy, spoken digit classification
-# Abhishek S - 1BF24AI010 - Deep Learning Lab
+# SaiTeja K - 1BM25AI433 - Deep Learning Lab
 # Requires: numpy, matplotlib, librosa, git (to download the Free Spoken Digit Dataset)
 # Run locally:  python rnn_numpy.py
 
 
 # # CE3 Part B - Basic RNN and backpropagation through time in NumPy
-# **Abhishek S - 1BF24AI010 - Deep Learning Lab**
+# SaiTeja K - 1BM25AI433- Deep Learning Lab**
 #
 # 1. A vanilla (Elman) RNN written from scratch in NumPy: forward pass and full BPTT
 # 2. Numerical gradient check (and why truncated BPTT fails it)
